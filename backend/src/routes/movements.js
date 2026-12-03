@@ -154,6 +154,9 @@ router.post('/movements/sync', requireAuth, async (req, res, next) => {
       }
     }
     // Respuesta en el mismo orden en que llegaron.
+    const resumen = [...byUuid.values()].reduce((acc, r) => ({ ...acc, [r.estado]: (acc[r.estado] || 0) + 1 }), {});
+    console.log(`sync usuario=${req.user.id} recibidos=${movimientos.length}`, JSON.stringify(resumen),
+      [...byUuid.values()].filter((r) => r.error).map((r) => r.error).slice(0, 5));
     const resultados = movimientos.map((m) => byUuid.get(typeof m?.uuid_cliente === 'string' ? m.uuid_cliente : ''));
     return res.json({ resultados });
   } catch (err) {

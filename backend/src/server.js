@@ -8,6 +8,16 @@ app.disable('x-powered-by');
 app.set('trust proxy', 1); // Render termina HTTPS en su proxy
 app.use(express.json({ limit: '1mb' }));
 
+// Log de cada request (método, ruta, código y duración) para revisarlo en la pestaña Logs de Render.
+// No se registran cuerpos ni tokens.
+app.use((req, res, next) => {
+  const start = Date.now();
+  res.on('finish', () => {
+    console.log(`${req.method} ${req.originalUrl} -> ${res.statusCode} (${Date.now() - start} ms)`);
+  });
+  next();
+});
+
 app.get('/', (req, res) => res.json({ servicio: 'FarmaStock API', version: '1.0.0' }));
 
 // Render lo usa como health check; también sirve para "despertar" el servicio antes de la demo.
