@@ -1,0 +1,24 @@
+sku;nombre;tipo;stock_minimo;codigo_barras;descripcion
+FS-0001;Paracetamol 500 mg x 16 comprimidos;BE;30;;Analgésico y antipirético
+FS-0002;Ibuprofeno 400 mg x 20 comprimidos;BE;30;;Antiinflamatorio
+FS-0003;Ibuprofeno 600 mg x 20 comprimidos;BE;20;;Antiinflamatorio
+FS-0004;Amoxicilina 500 mg x 21 cápsulas;BE;15;;Antibiótico, receta simple
+FS-0005;Losartán 50 mg x 30 comprimidos;BE;25;;Antihipertensivo
+FS-0006;Enalapril 10 mg x 20 comprimidos;BE;20;;Antihipertensivo
+FS-0007;Metformina 850 mg x 30 comprimidos;BE;25;;Antidiabético
+FS-0008;Atorvastatina 20 mg x 30 comprimidos;BE;15;;Hipolipemiante
+FS-0009;Omeprazol 20 mg x 30 cápsulas;BE;20;;Protector gástrico
+FS-0010;Ranitidina 150 mg x 20 comprimidos;BE;10;;Antiulceroso
+FS-0011;Famotidina 20 mg x 20 comprimidos;BE;10;;Antiulceroso, alternativa a ranitidina
+FS-0012;Loratadina 10 mg x 10 comprimidos;BE;15;;Antialérgico
+FS-0013;Cetirizina 10 mg x 10 comprimidos;BE;10;;Antialérgico
+FS-0014;Salbutamol inhalador 100 mcg x 200 dosis;BE;8;;Broncodilatador
+FS-0015;Diclofenaco 50 mg x 20 comprimidos;BE;15;;Antiinflamatorio
+FS-0016;Levotiroxina 100 mcg x 30 comprimidos;BE;10;;Hormona tiroidea
+FS-0017;Clotrimazol crema 1% x 20 g;BE;5;;Antimicótico tópico
+FS-0018;Clonazepam 2 mg x 30 comprimidos;BE;5;;Receta retenida
+FS-0019;Sertralina 50 mg x 30 comprimidos;BE;8;;Antidepresivo
+FS-0020;Tapsin Día x 24 comprimidos;MARCA;6;;Antigripal
+FS-0021;Aspirina 500 mg x 20 comprimidos;MARCA;6;;Analgésico
+FS-0022;Paracetamol 500 mg x 16 comprimidos CENABAST;BE;40;;Sin código de barras: se genera código interno
+FS-0023;Losartán 50 mg x 30 comprimidos CENABAST;BE;30;;Sin código de barras: se genera código interno
