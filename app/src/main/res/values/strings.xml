@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FarmaStock</string>
+    <string name="ok">Aceptar</string>
+    <string name="back">Volver</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Ingresa con tus credenciales de la Farmacia X</string>
+    <string name="login_email">Correo</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_show_password">Mostrar</string>
+    <string name="login_hide_password">Ocultar</string>
+    <string name="login_submit">Ingresar</string>
+    <string name="login_error_email">Ingresa un correo válido</string>
+    <string name="login_error_password">Ingresa tu contraseña</string>
+    <string name="login_error_credentials">Correo o contraseña incorrectos</string>
+    <string name="login_error_connection">Sin conexión. El primer inicio de sesión requiere internet</string>
+    <string name="login_error_unknown">No se pudo iniciar sesión. Intenta nuevamente</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_coming_soon">Disponible en un próximo sprint</string>
+    <string name="logout">Salir</string>
+
+    <!-- Roles -->
+    <string name="role_admin">Administrador</string>
+    <string name="role_qf">Químico Farmacéutico</string>
+    <string name="role_warehouse">Bodeguero</string>
+
+    <!-- Funcionalidades -->
+    <string name="feature_products">Productos</string>
+    <string name="feature_entry">Registrar entrada</string>
+    <string name="feature_exit">Registrar salida</string>
+    <string name="feature_stock_query">Consultar stock</string>
+    <string name="feature_lot_trace">Rastrear por lote</string>
+    <string name="feature_alerts">Alertas</string>
+    <string name="feature_alternatives">Alternativas terapéuticas</string>
+    <string name="feature_users">Usuarios y roles</string>
+    <string name="feature_reports">Informes</string>
+
+    <!-- Productos -->
+    <string name="products_title">Productos</string>
+    <string name="products_search">Buscar por nombre, SKU o código</string>
+    <string name="products_add">Agregar producto</string>
+    <string name="products_import">Importar CSV</string>
+    <string name="products_empty">No hay productos. Agrega uno o importa tu catálogo en CSV.</string>
+    <string name="product_stock">Stock: %1$d</string>
+    <string name="product_stock_low">Stock: %1$d (bajo el mínimo)</string>
+    <string name="product_codes">SKU %1$s · %2$s</string>
+    <string name="type_be">BE</string>
+    <string name="type_brand">Marca</string>
+    <string name="product_new_title">Nuevo producto</string>
+    <string name="product_edit_title">Editar producto</string>
+    <string name="product_sku">SKU</string>
+    <string name="product_barcode">Código de barras (opcional)</string>
+    <string name="product_internal_code">Código interno (opcional)</string>
+    <string name="product_generate_code">Generar código interno</string>
+    <string name="product_name">Nombre</string>
+    <string name="product_description">Descripción (opcional)</string>
+    <string name="product_type">Tipo</string>
+    <string name="product_min_stock">Stock mínimo</string>
+    <string name="product_save">Guardar</string>
+    <string name="err_sku_required">El SKU es obligatorio</string>
+    <string name="err_name_required">El nombre es obligatorio</string>
+    <string name="err_code_required">Ingresa un código de barras o genera un código interno</string>
+    <string name="err_barcode_invalid">El código de barras debe tener solo dígitos (8 a 14)</string>
+    <string name="err_min_stock">Ingresa un número entero de 0 o más</string>
+    <string name="err_dup_sku">Ya existe un producto con ese SKU</string>
+    <string name="err_dup_code">Ese código ya pertenece a otro producto</string>
+
+    <!-- Importación -->
+    <string name="import_title">Resultado de la importación</string>
+    <string name="import_summary">%1$d creados, %2$d actualizados, %3$d con errores</string>
+    <string name="import_error_line">Línea %1$d: %2$s</string>
+    <string name="import_failed">No se pudo leer el archivo</string>
+    <string name="import_err_missing_columns">faltan las columnas sku y nombre</string>
+    <string name="import_err_sku_empty">SKU vacío</string>
+    <string name="import_err_name_empty">nombre vacío</string>
+    <string name="import_err_type">tipo debe ser BE o MARCA</string>
+    <string name="import_err_min_stock">stock mínimo inválido</string>
+    <string name="import_err_barcode">código de barras inválido</string>
+    <string name="import_err_code_conflict">el código ya pertenece a otro producto</string>
+
+    <!-- Entradas -->
+    <string name="entry_title">Registrar entrada</string>
+    <string name="entry_section_reception">Recepción</string>
+    <string name="entry_provider">Proveedor</string>
+    <string name="entry_document">N° de documento / guía (opcional)</string>
+    <string name="entry_section_line">Agregar producto al pedido</string>
+    <string name="entry_search_product">Buscar producto (nombre, SKU o código)</string>
+    <string name="entry_lot">N° de lote</string>
+    <string name="entry_expiry">Vencimiento: %1$s</string>
+    <string name="entry_expiry_pick">Elegir fecha de vencimiento</string>
+    <string name="entry_quantity">Cantidad</string>
+    <string name="entry_price">Precio unitario (CLP)</string>
+    <string name="entry_add_line">Agregar al pedido</string>
+    <string name="entry_lines_title">Pedido (%1$d)</string>
+    <string name="entry_lines_empty">Aún no agregas productos</string>
+    <string name="entry_line_summary">Lote %1$s · vence %2$s · %3$d u. · CLP %4$s</string>
+    <string name="entry_remove">Quitar</string>
+    <string name="entry_register">Registrar recepción</string>
+    <string name="entry_success_title">Recepción registrada</string>
+    <string name="entry_success_message">Se registraron %1$d entradas y el stock quedó actualizado.</string>
+    <string name="err_product_required">Busca y selecciona un producto</string>
+    <string name="err_lot_required">Ingresa el número de lote</string>
+    <string name="err_expiry_required">Elige la fecha de vencimiento</string>
+    <string name="err_expiry_past">El vencimiento no puede estar en el pasado</string>
+    <string name="err_quantity">La cantidad debe ser un entero mayor que 0</string>
+    <string name="err_price">El precio debe ser un entero de 0 o más</string>
+    <string name="err_provider_required">Selecciona un proveedor</string>
+    <string name="err_no_lines">Agrega al menos un producto al pedido</string>
+    <string name="err_lot_mismatch">El lote %1$s ya existe con otra fecha de vencimiento</string>
+    <string name="err_product_not_found">Un producto del pedido ya no existe</string>
+    <string name="err_storage">No se pudo guardar. Intenta nuevamente</string>
+    <string name="err_not_authenticated">La sesión expiró. Vuelve a iniciar sesión</string>
+    <!-- Escáner -->
+    <string name="scan_button">Escanear</string>
+    <string name="scanner_hint">Apunta al código de barras del envase</string>
+    <string name="scanner_torch">Linterna</string>
+    <string name="scanner_close">Cerrar</string>
+    <string name="scanner_grant">Dar permiso de cámara</string>
+    <string name="scanner_permission_denied">Se necesita el permiso de cámara para escanear. También puedes buscar manualmente.</string>
+    <string name="scan_not_found">No hay un producto con el código %1$s</string>
+    <string name="scan_create_product">Crear producto con este código</string>
+
+    <!-- Consulta de stock -->
+    <string name="stock_title">Consultar stock</string>
+    <string name="stock_detail_title">Stock del producto</string>
+    <string name="stock_total">Stock total: %1$d</string>
+    <string name="stock_minimum">Mínimo: %1$d</string>
+    <string name="stock_lots_title">Lotes (vence primero arriba)</string>
+    <string name="stock_no_lots">Este producto aún no tiene lotes registrados</string>
+    <string name="lot_line">Lote %1$s · %2$d u.</string>
+    <string name="lot_expires">Vence %1$s</string>
+    <string name="lot_expired">VENCIDO el %1$s</string>
+    <string name="lot_expiring_soon">Vence pronto: %1$s</string>
+    <string name="lot_price">Precio unitario: CLP %1$s</string>
+    <string name="product_not_found">El producto ya no existe</string>
+
+    <!-- Salidas -->
+    <string name="exit_title">Registrar salida</string>
+    <string name="exit_section_product">Producto</string>
+    <string name="exit_section_lot">Lote</string>
+    <string name="exit_section_reason">Motivo</string>
+    <string name="exit_section_withdrawer">¿Quién retira?</string>
+    <string name="exit_lot_auto">Automático: vence primero (recomendado)</string>
+    <string name="exit_available">Disponible para dispensar: %1$d u.</string>
+    <string name="exit_plan_title">Saldrá de:</string>
+    <string name="exit_plan_line">Lote %1$s: %2$d u.</string>
+    <string name="exit_quantity">Cantidad</string>
+    <string name="exit_register">Registrar salida</string>
+    <string name="exit_notes">Observación (opcional)</string>
+    <string name="exit_success_title">Salida registrada</string>
+    <string name="exit_success_message">Se registraron %1$d movimiento(s). Stock restante: %2$d.</string>
+    <string name="exit_success_low">Atención: el stock quedó en el mínimo o bajo él. Conviene reponer.</string>
+    <string name="exit_no_users">No hay usuarios guardados. Conéctate una vez para descargar el directorio.</string>
+    <string name="reason_venta_libre">Venta libre</string>
+    <string name="reason_receta_simple">Receta simple</string>
+    <string name="reason_receta_retenida">Receta retenida</string>
+    <string name="reason_receta_cheque">Receta cheque</string>
+    <string name="reason_retiro_isp">Retiro alerta ISP</string>
+    <string name="reason_merma">Merma por vencimiento</string>
+    <string name="reason_devolucion">Devolución a proveedor</string>
+    <string name="reason_recepcion">Recepción de proveedor</string>
+    <string name="reason_correccion">Corrección</string>
+    <string name="err_withdrawer_required">Indica quién retira el producto</string>
+    <string name="err_reason_invalid">Motivo no válido</string>
+    <string name="err_lot_required_reason">Para este motivo debes elegir el lote</string>
+    <string name="err_lot_not_found">El lote ya no existe</string>
+    <string name="err_expired_lot">No se puede dispensar un lote vencido. Usa “Merma por vencimiento”</string>
+    <string name="err_insufficient">Stock insuficiente. Disponible: %1$d</string>
+
+    <!-- Trazabilidad -->
+    <string name="trace_title">Rastrear por lote</string>
+    <string name="trace_search">Número de lote</string>
+    <string name="trace_hint">Escribe un número de lote para ver dónde está y qué movimientos tuvo.</string>
+    <string name="trace_no_results">No hay lotes con ese número</string>
+    <string name="trace_in_warehouse">En bodega: %1$d u.</string>
+    <string name="trace_not_in_warehouse">Sin existencias en bodega</string>
+    <string name="trace_detail_title">Lote %1$s</string>
+    <string name="trace_history_title">Historial de movimientos</string>
+    <string name="trace_history_empty">Este lote aún no tiene movimientos</string>
+    <string name="movement_entry">Entrada</string>
+    <string name="movement_exit">Salida</string>
+    <string name="movement_line">%1$s · %2$d u. · %3$s</string>
+    <string name="movement_by">Registró: %1$s</string>
+    <string name="movement_withdrawn_by">Retiró: %1$s</string>
+    <string name="movement_pending_sync">Pendiente de sincronizar</string>
+    <string name="movement_synced">Sincronizado</string>
+    <string name="movement_failed">Error al sincronizar</string>
+    <!-- Home -->
+    <string name="home_status_alerts">%1$d alertas</string>
+    <string name="home_status_no_alerts">Sin alertas</string>
+    <string name="home_status_pending">%1$d por sincronizar</string>
+    <string name="home_status_synced">Todo sincronizado</string>
+    <string name="home_status_failed">%1$d rechazados</string>
+
+    <!-- Notificaciones -->
+    <string name="notif_channel">Alertas de inventario</string>
+    <string name="notif_title">Alertas de inventario: %1$d</string>
+    <string name="notif_expired">%1$d vencidos</string>
+    <string name="notif_out">%1$d sin stock</string>
+    <string name="notif_soon">%1$d por vencer</string>
+    <string name="notif_low">%1$d bajo el mínimo</string>
+
+    <!-- Alertas -->
+    <string name="alerts_title">Alertas</string>
+    <string name="alerts_empty">Todo en orden: no hay alertas pendientes</string>
+    <string name="alerts_warn_days">Avisar los vencimientos con %1$d días de anticipación</string>
+    <string name="alert_expired_days">Vencido hace %1$d días</string>
+    <string name="alert_expires_today">Vence hoy</string>
+    <string name="alert_expires_in">Vence en %1$d días</string>
+    <string name="alert_out">Sin stock</string>
+    <string name="alert_low">Stock %1$d (mínimo %2$d)</string>
+    <string name="alert_lot_detail">Lote %1$s · %2$d u. · vence %3$s</string>
+    <string name="alert_handle">Marcar atendida</string>
+    <string name="alert_alternatives">Alternativas</string>
+    <string name="alert_view_lot">Ver lote</string>
+
+    <!-- Sincronización -->
+    <string name="sync_title">Sincronización</string>
+    <string name="sync_pending">%1$d movimientos pendientes de enviar</string>
+    <string name="sync_all_done">Todo está sincronizado con el servidor</string>
+    <string name="sync_now">Sincronizar ahora</string>
+    <string name="sync_requested">Se enviarán en cuanto haya conexión</string>
+    <string name="sync_help">Los movimientos se guardan primero en este equipo y se envían solos cuando hay internet. Reenviar nunca duplica el stock.</string>
+    <string name="sync_failed_title">Rechazados por el servidor (%1$d)</string>
+    <string name="sync_failed_help">El servidor no aceptó estos movimientos. Corrígelos para dejar el stock coherente.</string>
+    <string name="sync_failed_line">%1$s · %2$d u. · lote %3$s</string>
+    <string name="sync_error_detail">Motivo: %1$s</string>
+    <string name="sync_correct">Corregir</string>
+    <string name="sync_correct_ok">Corrección registrada</string>
+    <string name="sync_correct_insufficient">No se puede deshacer: ese stock ya fue usado</string>
+    <string name="sync_correct_failed">No se pudo corregir el movimiento</string>
+
+    <!-- Alternativas terapéuticas -->
+    <string name="alt_title">Alternativas terapéuticas</string>
+    <string name="alt_pick_product">Producto que falta o se agota</string>
+    <string name="alt_for">Alternativas de %1$s</string>
+    <string name="alt_current_stock">Stock actual: %1$d</string>
+    <string name="alt_none">Aún no hay alternativas registradas</string>
+    <string name="alt_add_title">Agregar alternativa</string>
+    <string name="alt_add_search">Buscar alternativa (nombre, SKU o código)</string>
+    <string name="alt_remove">Quitar</string>
+    <string name="alt_added">Alternativa agregada</string>
+    <string name="alt_already">Ya estaba registrada</string>
+    <string name="alt_change_product">Cambiar producto</string>
+
+    <!-- Informes -->
+    <string name="reports_title">Informes</string>
+    <string name="reports_inventory">Inventario actual</string>
+    <string name="reports_inventory_desc">Productos, lotes, stock y valor</string>
+    <string name="reports_expiry">Productos por vencer</string>
+    <string name="reports_expiry_desc">Lotes vencidos o próximos a vencer</string>
+    <string name="reports_movements">Movimientos (30 días)</string>
+    <string name="reports_movements_desc">Entradas y salidas con sus responsables</string>
+    <string name="reports_pdf">PDF</string>
+    <string name="reports_excel">Excel</string>
+    <string name="reports_generating">Generando informe…</string>
+    <string name="reports_error">No se pudo generar el informe</string>
+    <string name="reports_share">Compartir informe</string>
+
+    <!-- Usuarios -->
+    <string name="users_title">Usuarios y roles</string>
+    <string name="users_new">Nuevo usuario</string>
+    <string name="users_name">Nombre</string>
+    <string name="users_email">Correo</string>
+    <string name="users_password">Contraseña (mínimo 8 caracteres)</string>
+    <string name="users_role">Rol</string>
+    <string name="users_create">Crear</string>
+    <string name="users_active">Activo</string>
+    <string name="users_inactive">Desactivado</string>
+    <string name="users_you">(tú)</string>
+    <string name="users_created">Usuario creado</string>
+    <string name="err_users_invalid">Revisa los datos: nombre, correo válido y clave de 8 o más caracteres</string>
+    <string name="err_users_email_taken">Ese correo ya está registrado</string>
+    <string name="err_users_self">No puedes desactivarte a ti mismo</string>
+    <string name="err_users_connection">Sin conexión. Esta acción necesita internet</string>
+    <string name="err_users_forbidden">No tienes permiso para esta acción</string>
+    <string name="err_users_unknown">No se pudo completar la acción</string>
+</resources>

@@ -1,0 +1,28 @@
+# Blueprint de Render: crea la API y la base de datos PostgreSQL en un solo paso.
+# Render → New → Blueprint → elegir este repositorio.
+services:
+  - type: web
+    name: farmastock-api
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: farmastock-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+
+databases:
+  - name: farmastock-db
+    plan: free
+    region: oregon
+    databaseName: farmastock
+    user: farmastock
